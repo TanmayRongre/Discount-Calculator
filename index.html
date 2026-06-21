@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Discount Calculator</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="main-container">
+        <div class="heading">
+            <div class="title">
+                Discount Calculator<span class="dot">.</span>
+            </div>
+        </div>
+        <div class="discount-container">
+            <div class="input-container">
+                <div class="input-group">
+                    <label class="input-lable" for="Percentage">Enter the discount percentage </label>
+                    <input class="input" type="number" id="Percentage" placeholder="e. g. 10 for 10%">
+                </div>
+                <div class="input-group">
+                    <label class="input-lable" for="Price">Enter the price</label>
+                    <input class="input" type="number" id="Price" placeholder="e. g. 1200 for ₹1200">
+                </div>
+                <label>Choose an Operation</label>
+                <div class="grid-operators">
+                    <button class="calculate-button" onclick="calculate()">Calculate Discounted Price</button>
+                </div>
+
+            </div>
+            <div class="output-container">
+                <label>Results</label>
+                <h2 id="result-box">-</h2>
+
+            </div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+
+</body>
+
+</html>
